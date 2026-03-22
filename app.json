@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "ConjuGo FR",
+    "slug": "conjuGoFR",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "cover",
+      "backgroundColor": "#002395"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.lkh9596.conjugofr",
+      "buildNumber": "1",
+      "infoPlist": {
+        "CFBundleDisplayName": "ConjuGo FR",
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#002395"
+      },
+      "package": "com.lkh9596.conjugofr",
+      "versionCode": 1
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": ""
+      }
+    }
+  }
+}
